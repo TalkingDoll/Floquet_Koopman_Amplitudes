@@ -1,0 +1,10 @@
+# data/ holds everything the figures and tables are built from (data/results), the orbit and
+# Floquet data (data/orbits) and the FHN seeds (data/seeds).  It is distributed as one archive
+# (see README, "Data"); only the small seeds are kept in git, so that everything can be recomputed.
+data/*
+!data/seeds/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+logs2d/
